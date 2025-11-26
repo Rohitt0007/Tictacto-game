@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1f1f1f, #0d0d0d);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+}
+
+h1 {
+  font-size: 36px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #00eaff, #007bff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.board {
+  width: 330px;
+  height: 330px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 0 auto 20px auto;
+  padding: 15px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px rgba(0, 170, 255, 0.3);
+}
+
+.cell {
+  height: 100px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 140, 255, 0.3);
+  border-radius: 12px;
+  font-size: 45px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: #00d9ff;
+  transition: 0.25s ease;
+}
+
+.cell:hover {
+  background: rgba(0, 140, 255, 0.2);
+  box-shadow: 0 0 12px rgba(0, 140, 255, 0.4);
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #006eff, #00d9ff);
+  color: white;
+  font-weight: bold;
+  transition: 0.2s;
+  box-shadow: 0 0 15px rgba(0, 140, 255, 0.5);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(0, 140, 255, 0.8);
+}
+
+.winning-message {
+  margin-top: 20px;
+  font-size: 26px;
+  font-weight: bold;
+  height: 35px;
+  color: #00eaff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
